@@ -4,13 +4,22 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: ergonautkb
       url-base: https://github.com/ergonautkb
+    - name: cormoran
+      url-base: https://github.com/cormoran
+    - name: caksoylar
+      url-base: https://github.com/caksoylar
+
   projects:
     - name: zmk
-      remote: zmkfirmware
-      revision: main
+      remote: cormoran
+      revision: v0.3-branch+dya
       import: app/west.yml
     - name: ergonautkb-zmk-module
       remote: ergonautkb
       revision: main
+    - name: zmk-rgbled-widget
+      remote: caksoylar
+      revision: v0.3
+
   self:
     path: config
